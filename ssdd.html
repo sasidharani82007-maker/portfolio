@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sasi | My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e1e3f, #6c3483);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #15152b;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #ffb6d9;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffb6d9;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .profile {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            border: 5px solid #ffb6d9;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .hero h2 {
+            font-size: 35px;
+            color: #ffb6d9;
+        }
+
+        .hero p {
+            margin-top: 12px;
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            color: #333;
+            padding: 30px;
+            margin: 25px 0;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .card h2 {
+            color: #8e44ad;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            line-height: 1.8;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #8e44ad;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .contact a {
+            color: #8e44ad;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #15152b;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            color: #ffb6d9;
+        }
+
+        button {
+            background: #ff69b4;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            margin-top: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #8e44ad;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+
+        <img
+        class="profile"
+        src="img.jpeg"
+        alt="Profile Image">
+
+        <h2>Hello, I'm Sasi!</h2>
+
+        <p>Welcome to My Personal Portfolio</p>
+
+        <p>A Student | Future Software Developer</p>
+
+        <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+            Know More About Me
+        </button>
+
+    </section>
+
+    <div class="container">
+
+        <!-- About Section -->
+        <section class="card" id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hello! My name is Sasi. I am a student
+                who is interested in computer science
+                and technology.
+            </p>
+
+            <p>
+                I enjoy learning programming languages,
+                exploring new technologies and improving
+                my technical knowledge.
+            </p>
+
+            <p>
+                My goal is to become a skilled software
+                developer and build creative projects.
+            </p>
+
+        </section>
+
+        <!-- Education Section -->
+        <section class="card">
+
+            <h2>Education</h2>
+
+            <p><b>Course:</b> B.Sc Computer Science</p>
+
+            <p><b>Status:</b> College Student</p>
+
+            <p><b>Interest:</b> Programming and Web Development</p>
+
+        </section>
+
+        <!-- Skills Section -->
+        <section class="card" id="skills">
+
+            <h2>My Skills</h2>
+
+            <div class="skills">
+
+                <div class="skill">Java</div>
+
+                <div class="skill">Python</div>
+
+                <div class="skill">HTML</div>
+
+                <div class="skill">CSS</div>
+
+            </div>
+
+        </section>
+
+        <!-- Hobbies Section -->
+        <section class="card">
+
+            <h2>My Interests</h2>
+
+            <p>• Learning new technologies</p>
+            <p>• Coding and programming</p>
+            <p>• Exploring creative ideas</p>
+            <p>• Improving my knowledge</p>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="card contact" id="contact">
+
+            <h2>Contact Me</h2>
+
+            <p><b>Name:</b> Sasi</p>
+
+            <p>
+                <b>Email:</b>
+                <a href="mailto:sasi25@gmail.com">
+                    sasi25@gmail.com
+                </a>
+            </p>
+
+            <p>Feel free to contact me through email!</p>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Sasi | My Personal Portfolio</p>
+        <p>Thank You for Visiting My Website!</p>
+    </footer>
+
+</body>
+</html>
