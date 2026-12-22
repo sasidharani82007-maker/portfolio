@@ -1,3 +1,467 @@
+<<<<<<< HEAD
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sasi Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* MAIN DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --purple: #9333EA;
+    --light: #C084FC;
+    --lavender: #E9D5FF;
+    --dark: #10051F;
+    --card: #241044;
+}
+
+body {
+    background: var(--dark);
+    color: white;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #190B2D;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 0 15px #9333EA;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    color: var(--light);
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+}
+
+nav ul a:hover {
+    color: var(--light);
+}
+
+/* HOME SECTION */
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 8%;
+    gap: 40px;
+    background: linear-gradient(135deg,#10051F,#301052,#160829);
+}
+
+.home-content {
+    max-width: 550px;
+}
+
+.home-content h3 {
+    color: var(--light);
+}
+
+.home-content h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.home-content h1 span {
+    color: #C084FC;
+    text-shadow: 0 0 20px #9333EA;
+}
+
+.home-content h2 {
+    color: #D8B4FE;
+}
+
+.home-content p {
+    color: var(--lavender);
+    line-height: 1.9;
+    margin: 20px 0;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: linear-gradient(90deg,#7E22CE,#A855F7);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 0 15px #9333EA;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px #C084FC;
+}
+
+/* PROFILE IMAGE */
+
+.profile img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #C084FC;
+    box-shadow: 0 0 25px #9333EA,
+                0 0 50px #A855F7;
+    transition: .4s;
+}
+
+.profile img:hover {
+    transform: scale(1.05);
+}
+
+/* COMMON SECTIONS */
+
+section {
+    padding: 80px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.heading span {
+    color: var(--light);
+}
+
+/* ABOUT */
+
+.about {
+    background: #190B2D;
+}
+
+.about-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid #A855F7;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #381568;
+}
+
+.about-card h2 {
+    color: var(--light);
+    margin-bottom: 20px;
+}
+
+.about-card p {
+    color: var(--lavender);
+    line-height: 2;
+}
+
+/* SKILLS */
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.skill-card {
+    width: 250px;
+    padding: 35px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid #A855F7;
+    border-radius: 20px;
+    transition: .4s;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #9333EA;
+}
+
+.skill-card h2 {
+    font-size: 45px;
+}
+
+.skill-card h3 {
+    color: var(--light);
+    margin: 15px 0;
+}
+
+.skill-card p {
+    color: var(--lavender);
+}
+
+/* EDUCATION */
+
+.education {
+    background: #190B2D;
+}
+
+.education-card {
+    max-width: 500px;
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+    background: var(--card);
+    border-left: 5px solid #A855F7;
+    border-radius: 20px;
+}
+
+.education-card h2 {
+    color: var(--light);
+    margin-bottom: 15px;
+}
+
+.education-card h3 {
+    color: #D8B4FE;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+
+.contact-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid #A855F7;
+    border-radius: 20px;
+}
+
+.contact-card h2 {
+    color: var(--light);
+}
+
+.contact-card p {
+    color: var(--lavender);
+    margin: 20px 0;
+}
+
+.contact-card h3 {
+    color: #D8B4FE;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #080312;
+    color: var(--light);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .profile img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .heading {
+        font-size: 30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+<nav>
+    <h2 class="logo">Sd.</h2>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+<div class="home-content">
+
+    <h3>WELCOME TO MY PORTFOLIO</h3>
+
+    <h1>Hello, I'm <span>Sd</span></h1>
+
+    <h2>B.Sc Computer Science Student</h2>
+
+    <p>
+        I am passionate about programming,
+        web development and technology.
+        I love learning new skills and
+        exploring creative ideas.
+    </p>
+
+    <a href="#about" class="btn">Explore More</a>
+
+</div>
+
+<div class="profile">
+
+    <img src="https://wallpapers.com/cute-girly-girl"
+    alt="https://wallpapers.com/cute-girly-girl">
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+<h1 class="heading">About <span>Me</span></h1>
+
+<div class="about-card">
+
+    <h2>Hi! I'm Sasidharani 💜</h2>
+
+    <p>
+        I am a B.Sc Computer Science student
+        studying at VIAAS.
+
+        I am interested in HTML and Python.
+        I enjoy learning new technologies
+        and improving my programming skills.
+
+        My goal is to become a skilled
+        software developer.
+    </p>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+
+<h1 class="heading">My <span>Skills</span></h1>
+
+<div class="skill-container">
+
+    <div class="skill-card">
+        <h2>🌐</h2>
+        <h3>HTML</h3>
+        <p>Web Development</p>
+    </div>
+
+    <div class="skill-card">
+        <h2>🐍</h2>
+        <h3>Python</h3>
+        <p>Programming Language</p>
+    </div>
+
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education">
+
+<h1 class="heading">My <span>Education</span></h1>
+
+<div class="education-card">
+
+    <h2>🎓 B.Sc Computer Science</h2>
+    <h3>VIAAS</h3>
+    <p>Currently Pursuing</p>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+<h1 class="heading">Contact <span>Me</span></h1>
+
+<div class="contact-card">
+
+    <h2>Let's Connect!</h2>
+
+    <p>Thank you for visiting my portfolio.</p>
+
+    <a href="mailto:sasi25@gmail.com" class="btn">
+        Send Email
+    </a>
+
+    <h3>📧 sasi25@gmail.com</h3>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Sasidharani | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+=======
 
 <!DOCTYPE html>
 <html lang="en">
@@ -366,9 +830,8 @@ footer {
 </div>
 
 <div class="profile">
-
-    <img src="https://wallpapers.com/cute-girly-girl"
-    alt="https://wallpapers.com/cute-girly-girl">
+    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600"
+    alt="Profile Image">
 </div>
 
 </section>
@@ -460,3 +923,4 @@ footer {
 
 </body>
 </html>
+>>>>>>> d4b20171f90705bfccb6d59343199bbd700f22d4
